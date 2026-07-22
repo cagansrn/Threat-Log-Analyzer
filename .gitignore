@@ -1,0 +1,11 @@
+# Veritabanı dosyaları
+*.db
+threat_intel.db
+
+# Log dosyaları
+*.log
+sample_auth.log
+
+# Python önbellek dosyaları
+__pycache__/
+*.py[cod]
